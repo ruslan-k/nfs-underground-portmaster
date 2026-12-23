@@ -1,0 +1,30 @@
+{
+  "version": 4,
+  "name": "nfsug1.zip",
+  "items": [
+    "Need for Speed Underground.sh",
+    "Need for Speed Underground.png",
+    "nfsug1"
+  ],
+  "items_opt": [],
+  "attr": {
+    "title": "Need for Speed: Underground",
+    "porter": ["manuelpllull", "ruslan-k"],
+    "desc": "Street racing and car tuning in a static recompilation of the PC 1.4 game, adapted from NDRWhun's PS Vita port and tuned for R36S / ArchR (Wayland/Sway + Mali-G31) as well as dArkOS, ROCKNIX, and Knulli.",
+    "desc_md": null,
+    "inst": "Copy your installed PC game, patched to version 1.4 with a no-DVD Speed.exe (US or European), into ports/nfsug1/gamedata/.",
+    "inst_md": null,
+    "genres": [
+      "racing"
+    ],
+    "image": null,
+    "rtr": false,
+    "exp": false,
+    "runtime": [],
+    "reqs": [],
+    "arch": [
+      "armhf"
+    ],
+    "min_glibc": "2.27"
+  }
+}

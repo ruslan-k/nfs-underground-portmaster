@@ -1,0 +1,18 @@
+# Never commit copyrighted game data, saves, logs, or driver shader caches
+portmaster/nfsug1/gamedata/*
+!portmaster/nfsug1/gamedata/.gitkeep
+
+portmaster/nfsug1/gles_programs.bin
+portmaster/nfsug1/registry.txt
+portmaster/nfsug1/log.txt
+portmaster/nfsug1/log.prev.txt
+portmaster/nfsug1/nfsu.log
+portmaster/nfsug1/bench_frames.csv
+portmaster/nfsug1/.run.lock
+portmaster/nfsug1/.swapfile
+
+# Build / release outputs
+dist/
+*.zip
+*.sha256
+.DS_Store
